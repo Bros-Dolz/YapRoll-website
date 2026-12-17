@@ -243,6 +243,15 @@ p { margin: 0 0 1rem; }
 .hero .lede { font-size: clamp(1.1rem, 2vw, 1.35rem); color: var(--text-secondary); max-width: 34rem; margin-bottom: 1.75rem; }
 .cta { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 .cta .fine { width: 100%; color: var(--text-muted); font-size: .9rem; margin-top: .25rem; }
+/* The small link to the other site: yaproll.app for Android, ios.yaproll.app
+   for the iPhone, each pointing to the other. */
+.cta .other-site { width: 100%; margin: 0; }
+.other-site a {
+  display: inline-flex; align-items: center; padding: .4rem .85rem; border-radius: 999px;
+  border: 1px solid var(--border-default); color: var(--text-secondary);
+  font-size: .85rem; font-weight: 600; text-decoration: none;
+}
+.other-site a:hover { border-color: var(--border-strong); color: var(--text-primary); background: var(--surface-subtle); }
 
 /* The app itself, in a phone: a screenshot of the current build inside a
    dark body with rounded corners, a front camera over the status bar and
